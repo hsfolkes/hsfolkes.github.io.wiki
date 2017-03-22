@@ -1,2 +1,9 @@
-Our website models the periodic table. Within our website, users can view information on the elements of the periodic table, the periodic families, and phases of the elements. 
+Our website models the periodic table. Within our website, users can view information on the elements of the periodic table, the periodic table families, and phases of the elements. 
+
+
+# Problems
+Many websites about the periodic table of elements are full of scientific jargon that is hard for users to understand. Moreover, many of these websites look outdated which make users uninterested when it comes to learning about the periodic table topics. Our website aims to keep users interested in learning by providing easy to understand information, plenty of images, and links to educational yet entertaining videos. 
+
+# Use Cases
+Our website is ideal for science students needing to complete chemistry projects or chemistry enthusiasts wanting to learn about the elements of the periodic table. The website contains many images and videos to help users understand the properties, hazards, and uses of the elements of the periodic table. 
 
