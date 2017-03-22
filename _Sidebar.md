@@ -1,1 +1,1 @@
-[title]: https://github.com/hsfolkes/cs329e-idb/wiki/Title
+[title]
