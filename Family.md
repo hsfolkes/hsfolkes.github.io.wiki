@@ -9,3 +9,5 @@ The family page also contains links to the individual families in the table. The
 1. Alkali Metals
 2. Halogens
 3. Noble Gases
+
+## Use Cases
