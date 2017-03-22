@@ -1,6 +1,6 @@
 Welcome to the cs329e-idb wiki!
 
-Team Name
+DREAM TEAM
 * Haley Folkes
 * Emmanuel Limones
 * Sarah Moor
