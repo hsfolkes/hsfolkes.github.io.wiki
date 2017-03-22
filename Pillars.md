@@ -1,0 +1,26 @@
+The pillars reflect topics related to the periodic table of elements.
+
+## Element
+The element page contains information about the elements found in the periodic table. The attributes mentioned are:
+1.
+2.
+3.
+4.
+5.
+
+
+## Family
+The family page contains information about the families of elements. The attributes mentioned are:
+1.
+2.
+3.
+4.
+5.
+
+## Phase
+The phase page contains information about the phases of the elements. The attributes mentioned are:
+1.
+2.
+3.
+4.
+5.
