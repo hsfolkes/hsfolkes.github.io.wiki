@@ -1,0 +1,11 @@
+The element page contains information about the elements found in the periodic table. Included is a table with the following attributes:
+1. Name of the Element
+2. Atomic Number
+3. Symbol
+4. Atomic Mass
+5. Stable Phase
+
+The element page also contains links to the individual elements in the table. The users can click on the name of the element in order to be directed to the individual page. The individual page contains information, videos, and images specific to the chosen element. The following elements have individual pages:
+1. Argon 
+2. Fluorine
+3. Sodium
