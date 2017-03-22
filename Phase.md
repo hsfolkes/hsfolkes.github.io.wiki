@@ -9,3 +9,5 @@ The phase page also contains links to the individual phases in the table. The us
 1. Solid
 2. Liquid
 3. Gas
+
+## Use Cases
