@@ -10,4 +10,4 @@ The family page also contains links to the individual families in the table. The
 2. Halogens
 3. Noble Gases
 
-## Use Cases
+### Use Cases
