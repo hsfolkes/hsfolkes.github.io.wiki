@@ -8,7 +8,7 @@ CSS was used to style the visual aesthetic of the website. Features such as the 
 Javascript was used to add behavior to the website. At the bottom of the individual pillar pages, there is a chemistry joke with an action button. When the user clicks the button, the punchline to the joke can be read. The home or splash page also contains a button to generate the joke punchline.  
 
 ### Namecheap
-Namecheap was used to reserve a domain for the website for easier access, which was linked to our Github pages.
+Namecheap was used to reserve a domain for the website for easier access, which was linked to our Github pages. Users can go to theperiodicelementsofcomputing.me to view our website.
 
 ### w3schools.com
 The website was used when looking for templates and for CSS, JavaScript, and Boostrap tutorials. The templates for the carousel plugin and navigation bar were found in w3schools.com and were then styled using CSS.
