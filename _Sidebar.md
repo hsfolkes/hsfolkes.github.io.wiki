@@ -1,4 +1,4 @@
-* [Title](https://github.com/hsfolkes/cs329e-idb/wiki/Title)  
+* [Periodic Table of Elements](https://github.com/hsfolkes/cs329e-idb/wiki/Title)  
 * [Introduction](https://github.com/hsfolkes/cs329e-idb/wiki/Introduction)    
 * [Pillars](https://github.com/hsfolkes/cs329e-idb/wiki/Pillars)    
   * [Element](https://github.com/hsfolkes/cs329e-idb/wiki/Element)   
