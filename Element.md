@@ -15,5 +15,5 @@ The element page also contains links to the individual elements in the table. Th
 All of the individual element pages provide links to relevant Youtube videos. Also, links detailing safety concerns tied to the specific element are provided.  
 
 ### Links to Individual Pages & Other Pillars  
-Below is a diagram that shows the links between the individual pages and other pillar pages. The element page contains links to the individual element pages as well as the individual family pages. In addition, all of the individual element pages link to the other pillar pages, family and phase.  
+Below is a diagram that shows the links between the individual pages and other pillar pages. The element page contains links to the individual element pages as well as the individual family pages. In addition, all of the individual element pages link to the other pillar pages, family and phase. The arrows represent the direction of the link.  
 ![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/dev/WebImages/elementlinks.JPG)
