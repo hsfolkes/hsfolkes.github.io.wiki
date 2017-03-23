@@ -10,5 +10,6 @@ The element page also contains links to the individual elements in the table. Th
 1. Argon 
 2. Fluorine
 3. Sodium
+All of the individual element pages provide links to relevant Youtube videos.
 
-### Use Cases
+### Links between Pillars & Individual Pages
