@@ -1,7 +1,11 @@
 ## Bootstrap 
 
+
 ## CSS
+CSS was used to style the visual aesthetic of the website. Features such as the padding, color, font style of the navigation bar, data tables, images, and text were tailored using CSS. Included in the repository is a style.css file, which was used as a template for the navigation bar seen in all the web pages. Within the web html files is css code specific to the web page; for example, in the about html file paragraph padding was specified in order to satisfy the arrangement between team member biographies and pictures.
 
 ## Javascript
+Javascript was used to add behavior to the website. At the bottom of the individual pillar pages, an action button can be seen. When the user clicks the button, a chemistry joke is displayed.  
 
 ## Namecheap
+Namecheap was used to reserve a domain for the website for easier access.
