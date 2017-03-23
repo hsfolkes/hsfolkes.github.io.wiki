@@ -15,4 +15,5 @@ The element page also contains links to the individual elements in the table. Th
 All of the individual element pages provide links to relevant Youtube videos. Also, links detailing safety concerns tied to the specific element are provided.  
 
 ### Links to Individual Pages & Other Pillars  
-![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/dev/WebImages/NFPA_sodium.png)
+Below is a diagram that shows the links between the individual pages and other pillar pages. The element page contains links to the individual element pages as well as the individual family pages. In addition, all of the individual element pages link to the other pillar pages, family and phase.  
+![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/dev/WebImages/elementlinks.JPG)
