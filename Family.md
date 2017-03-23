@@ -8,6 +8,9 @@ The family page contains information about the families of elements. Included is
 The family page also contains links to the individual families in the table. The users can click on the name of the family in order to be directed to the individual page. The individual page contains information, videos, and images specific to the chosen family. The following families have individual pages:
 1. Alkali Metals
 2. Halogens
-3. Noble Gases
+3. Noble Gases  
+
+**Embedded Links:**  
 At the bottom of the individual family pages are links to Youtube videos.
-### Use Cases
+
+### Links to Pillars
