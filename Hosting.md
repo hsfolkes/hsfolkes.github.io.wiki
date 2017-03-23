@@ -1,11 +1,14 @@
 Github pages and Namecheap were used to host the website.
 
-**Github Pages**  
+**Github Pages**   
 
-**Namecheap** 
-The domain [theperiodicelementsofcomputing.me](theperiodicelementsofcomputing.me) was reserved through Namecheap.   
-1. Get an account on Namecheap using your edu email. Usually you can choose your domain name first. The domain name should be like yourname.me since the .me domain is free for students with a valid edu email address. You can create your account after choosing the domain. 
- 
+**Namecheap**  
+1. The domain [theperiodicelementsofcomputing.me](theperiodicelementsofcomputing.me) was reserved through Namecheap for free using a utexas.edu email address.  
+2. Afterwards, a new file was created and committed in the Github repo called CNAME. The domain name was included in CNAME.  
+3. In Namecheap, the Advanced DNS option was clicked. 
+4. 
+
+
 2. After creating the domain on Namecheap, go to your Github repo, create a new file and put your domain name in it (it should just be a single line like yourname.me). Save it as CNAME and commit it to your GitHub repo.
  
 3. Go to the dashboard of your Namecheap account, then you can see the list of your domain names, find the desired domain name from your Domain List, and then hover over the small house icon to reveal the Advanced DNS option and click it.
