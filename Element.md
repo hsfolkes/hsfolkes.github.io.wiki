@@ -6,7 +6,7 @@ The element page contains information about the elements found in the periodic t
 5. Stable Phase
 
 ### Individual Pages
-The element page also contains links to the individual elements in the table. The users can click on the name of the element in order to be directed to the individual page. The individual page contains information, videos, and images specific to the chosen element. The following elements have individual pages:
+The element page also contains links to the individual elements in the table. The users can click on the name of the element in order to be directed to the individual page. Plenty of information about the individual elements are given. The individual pages contains information, videos, and images specific to the chosen element. The following elements have individual pages:
 1. Argon 
 2. Fluorine
 3. Sodium    
