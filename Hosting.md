@@ -10,3 +10,5 @@ The following steps were completed to link a URL to the Github pages.
 3. In the dashboard of our Namecheap account, we hovered over the house icon and clicked on Advanced DNS options. 
 4. We edited 3 different records:
 The first two were "A Record" records with "@" for Host and IP addresses of 192.30.252.153 and 192.30.252.154, respectively. The final record was a "CNAME Record" with Host set to "www" and the IP Address set to the "hsfolkes.github.io."
+
+Users can now visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/).
