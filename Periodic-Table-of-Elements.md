@@ -1,4 +1,4 @@
-Welcome to the cs329e-idb wiki!
+Welcome to the cs329e-idb wiki! Visit (theperiodicelementsofcomputing.me) to view our website.
 
 THE DREAM TEAM
 * Haley Folkes
