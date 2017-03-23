@@ -6,9 +6,9 @@ The element pillar includes the elements found in the periodic table.
 Users 
 
 ### Family
-The family pillar includes the families of elements. Elements in a certain family share similar characteristics.
+The family pillar includes the families of elements. Elements in a certain family share similar characteristics.  
 **Use Cases:**
 
 ### Phase
-The phase pillar includes the phases of elements such as solid, liquid, and gas. 
+The phase pillar includes the phases of elements such as solid, liquid, and gas.  
 **Use Cases:**
