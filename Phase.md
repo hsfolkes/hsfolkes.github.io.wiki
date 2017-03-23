@@ -15,5 +15,5 @@ The phase page also contains links to the individual phases in the table. The us
 At the bottom of the individual phase pages are links to informative Youtube videos.  
 
 ### Links to Individual Pages & Other Pillars  
-The phase page contains links to the individual phase pages. The solid and liquid individual phase pages contain links to the other individual phase pages. The liquid page links back to the phase page. Below is a diagram illustrating the link directions for the phase page.
+The phase page contains links to the individual phase pages. All of the individual phase pages contain links to the other individual phase pages. The liquid page links back to the phase page. Below is a diagram illustrating the link directions for the phase page.
 ![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/dev/WebImages/phaselinks.JPG)
