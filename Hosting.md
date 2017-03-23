@@ -4,6 +4,7 @@ Github pages and Namecheap were used to host the website.
 In order to host on github pages, we created our repository and named it according to the username.github.io standard, which in our case is hsfolkes.github.io. We cloned the repository onto our local machine. Then, we added and committed the necessary html and css files and images into a dev branch. After ensuring all the files worked properly, we pushed these changes to the master branch in our repository.
 
 **Namecheap**  
+The following steps were completed to link a URL to the Github pages.  
 1. The domain [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) was reserved through Namecheap for free using a utexas.edu email address.  
 2. Afterwards, a new file was created and committed in the Github repo called CNAME. The domain name was included in CNAME.  
 3. In the dashboard of our Namecheap account, we hovered over the house icon and clicked on Advanced DNS options. 
