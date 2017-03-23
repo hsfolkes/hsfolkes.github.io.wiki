@@ -10,6 +10,8 @@ The phase page also contains links to the individual phases in the table. The us
 1. Solid
 2. Liquid
 3. Gas
+
+**Embedded Links:**  
 At the bottom of the individual phase pages are links to informative Youtube videos.  
 
 ### Links to Individual Pages & Other Pillars  
