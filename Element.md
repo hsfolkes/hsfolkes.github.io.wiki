@@ -14,4 +14,5 @@ The element page also contains links to the individual elements in the table. Th
 **Embedded Links:**  
 All of the individual element pages provide links to relevant Youtube videos. Also, links detailing safety concerns tied to the specific element are provided.  
 
-### Links to Pillars
+### Links to Individual Pages & Other Pillars  
+![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/dev/WebImages/NFPA_sodium.png)
