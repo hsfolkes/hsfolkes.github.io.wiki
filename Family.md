@@ -13,6 +13,6 @@ The family page also contains links to the individual families in the table. The
 **Embedded Links:**  
 At the bottom of the individual family pages are links to Youtube videos.
 
-### Links to Pillars
-Below is a diagram that shows the links between the individual pages and other pillar pages. The element page contains links to the individual element pages as well as the individual family pages. In addition, all of the individual element pages link to the other pillar pages, family and phase.  
+### Links to Individual Pages & Other Pillars  
+The family page contains links to the individual family pages and to the individual element pages. Below is a diagram depicting the links paths from the family page. 
 ![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/dev/WebImages/familylinks.JPG)
