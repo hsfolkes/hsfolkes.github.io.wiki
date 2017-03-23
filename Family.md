@@ -9,5 +9,5 @@ The family page also contains links to the individual families in the table. The
 1. Alkali Metals
 2. Halogens
 3. Noble Gases
-
+At the bottom of the individual family pages are links to Youtube videos.
 ### Use Cases
