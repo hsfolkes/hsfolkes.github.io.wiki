@@ -1,5 +1,5 @@
 ### Bootstrap 
-Bootstrap was used to facilitate the formatting of the website. All of the web pages use a bootstrap grid template in order to add uniformity to the layout of the website. Additionally, the Bootstrap Carousel plugin was used in the splash page. The carousel plugin allows for a slideshow of pictures to be generated. 
+Bootstrap was used to facilitate the formatting of the website. All of the web pages use a bootstrap grid template in order to add uniformity to the layout of the website. All of the html files contain a reference to the grid template. Additionally, the Bootstrap Carousel plugin was used in the splash page. The carousel plugin allows for a slideshow of pictures to be generated. 
 
 ### CSS
 CSS was used to style the visual aesthetic of the website. Features such as the padding, color, font style of the navigation bar, data tables, images, and text were tailored using CSS. Included in the repository is a style.css file, which was used as a style and formatting template for the navigation bar seen in all the web pages. Within the web html files is css code specific to the web page; for example, in the about html file paragraph padding was specified in order to satisfy the arrangement between team member biographies and pictures.
@@ -7,7 +7,7 @@ CSS was used to style the visual aesthetic of the website. Features such as the 
 ### Javascript
 Javascript was used to add behavior to the website. At the bottom of the individual pillar pages, there is a chemistry joke with an action button. When the user clicks the button, the punchline to the joke can be read. The home or splash page also contains a button to generate the joke punchline.  
 
-JavaScript was also used to add sortability to the data tables seen in the element, family, phase, and transition metal pages. The header columns contain arrows allowing the user to sort the tables by descending or ascending order according to any column or to multiple columns. In the repository, the file sorttable.js cointains the javascript code allowing the sort feature. The following website was used in the creation of the javascript code: [https://www.kryogenix.org/code/browser/sorttable/](https://www.kryogenix.org/code/browser/sorttable/).
+JavaScript was also used to add sortability to the data tables seen in the element, family, phase, and transition metal pages. The header columns contain arrows allowing the user to sort the tables by descending or ascending order according to any column or to multiple columns. In the repository, the file sorttable.js cointains the javascript code allowing the sort feature. This file is referenced on all of the html files of the pillar pages. The following website was used in the creation of the javascript code: [https://www.kryogenix.org/code/browser/sorttable/](https://www.kryogenix.org/code/browser/sorttable/).
 
 ### Namecheap
 Namecheap was used to reserve a domain for the website for easier access, which was linked to our Github pages. Users can go to [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) to view the website.
