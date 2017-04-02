@@ -9,6 +9,8 @@ Javascript was used to add behavior to the website. At the bottom of the individ
 
 JavaScript was also used to add sortability to the data tables seen in the element, family, phase, and transition metal pages. The header columns contain arrows allowing the user to sort the tables by descending or ascending order according to any column or to multiple columns. In the repository, the file sorttable.js cointains the javascript code allowing the sort feature. This file is referenced on all of the html files of the pillar pages. The following website was used in the creation of the javascript code: [https://www.kryogenix.org/code/browser/sorttable/](https://www.kryogenix.org/code/browser/sorttable/).
 
+Additionally, the Bootstrap Carousel plugin mentioned earlier uses JavaScript. JavaScript is used to define the amount of time before the carousel changes to the next image and it also pauses the carousel once the mouse pointer enters the carousel and continious the cariousel once the mouse pointer exits the carousel. 
+
 ### Namecheap
 Namecheap was used to reserve a domain for the website for easier access, which was linked to our Github pages. Users can go to [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) to view the website.
 
