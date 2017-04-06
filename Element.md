@@ -19,4 +19,4 @@ All of the individual element pages provide links to relevant Youtube videos. Al
 
 ### Links to Individual Pages & Other Pillars  
 Below is a diagram that shows the links between the individual pages and other pillar pages. The element page contains links to the individual element pages as well as the individual family pages. In addition, all of the individual element pages link to the other pillar pages, family and phase. The arrows represent the direction of the link.  
-![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/tree/master/WebImages/Element_Wiki_Diagram.png)
+![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/master/WebImages/Element_Wiki_Diagram.png)
