@@ -15,6 +15,8 @@ The element page also contains links to the individual elements in the table. Th
 6. Iron
 7. Mercury
 8. Sodium  
+9. Lithium
+10. Cadmium
 
 **Embedded Links:**  
 All of the individual element pages provide links to relevant Youtube videos. Also, links detailing safety concerns tied to the specific element are provided.  
