@@ -12,6 +12,8 @@ The family page also contains links to the individual families in the table. The
 3. Transition Metals
 4. Halogens
 5. Noble Gases
+6. Lanthanides
+7. Actinides
 
 **Embedded Links:**  
 At the bottom of the individual family pages are links to Youtube videos.
