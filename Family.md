@@ -8,9 +8,10 @@ The family page contains information about the families of elements. Included is
 ### Individual Pages  
 The family page also contains links to the individual families in the table. The users can click on the name of the family in order to be directed to the individual page. The individual page contains information, videos, and images specific to the chosen family. The following families have individual pages:
 1. Alkali Metals
-2. Transition Metals
-3. Halogens
-4. Noble Gases
+2. Alkaline Earth Metals
+3. Transition Metals
+4. Halogens
+5. Noble Gases
 
 **Embedded Links:**  
 At the bottom of the individual family pages are links to Youtube videos.
