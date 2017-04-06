@@ -18,4 +18,4 @@ At the bottom of the individual family pages are links to Youtube videos.
 
 ### Links to Individual Pages & Other Pillars  
 The family page contains links to the individual family pages and to the individual element pages. Below is a diagram depicting the links paths from the family page. 
-![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/dev/WebImages/familylinks.JPG)
+![Link Diagram](https://github.com/hsfolkes/hsfolkes.github.io/blob/dev/WebImages/Family_Wiki_Diagram.png)
