@@ -9,7 +9,10 @@ The element page contains information about the elements found in the periodic t
 The element page also contains links to the individual elements in the table. The users can click on the name of the element in order to be directed to the individual page. Plenty of information about the individual elements are given. The individual pages contains information, videos, and images specific to the chosen element. The following elements have individual pages:
 1. Argon 
 2. Fluorine
-3. Sodium    
+3. Gold
+4. Iron
+5. Mercury
+6. Sodium  
 
 **Embedded Links:**  
 All of the individual element pages provide links to relevant Youtube videos. Also, links detailing safety concerns tied to the specific element are provided.  
