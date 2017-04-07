@@ -16,4 +16,4 @@ The family page would be beneficial to users who want to learn about the familie
 The phase pillar includes the phases of elements such as solid, liquid, and gas.  
 
 **Use Cases:**  
-The phase page is for users that are interested in learned about the transitions between phases and how the different phases behave.  
+The phase page is for users that are interested in learned about the transitions between phases and how the different phases behave. It includes specific information about the types of phases changes that occur in materials as temperature increases and decreases. This includes, but is not limited to, freezing, condensation, and vaporization, to name a few. 
