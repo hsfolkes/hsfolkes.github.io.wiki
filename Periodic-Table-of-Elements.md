@@ -8,3 +8,5 @@ THE DREAM TEAM
 * Sarah Moor
 * Kevin Pappas
 * Isis Ramirez
+
+This website was created in conjunction with Elements of Software Engineering at the University of Texas at Austin. 
