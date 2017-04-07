@@ -10,7 +10,7 @@ The element page would be helpful to users that want to learn about individual e
 The family pillar includes the families of elements. Elements in a certain family share similar characteristics.  
 
 **Use Cases:**  
-The family page would be beneficial to users who want to learn about the families of elements rather than individual elements. Other use cases would include wanting to discover what the largest or smallest family is or wanting to learn about the common characteristics of the families. 
+The family page would be beneficial to users who want to learn about the families of elements rather than individual elements. Other use cases would include wanting to discover what the largest or smallest family is or wanting to learn about the common characteristics of the families. This is particularly useful if the user desires general information about similar elements, rather than specific information about one element. 
 
 ### Phase
 The phase pillar includes the phases of elements such as solid, liquid, and gas.  
