@@ -14,10 +14,10 @@ Flask is a micro web framework written in Python that developers use to write we
 Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. Git programming was used throughout the development of our websites when making changes, commits, merges, etc. to our repository.   
 
 ### Github  
-A github repository was used to maintain all of our necessary web development files including images, css, and javascript files. 
+A github repository was used to maintain all of our necessary web development files including images, css, and javascript files. Additionally, our github repository was used to host the website. 
 
 ### Google Slides  
-Stuff. 
+Google slides was used in the creation of our final team presentation. Google slides allowed all members to collaborate and add to the presentation.  
 
 ### Javascript
 Javascript was used to add behavior to the website. At the bottom of the individual pillar pages, there is a chemistry joke with an action button. When the user clicks the button, the punchline to the joke can be read. The home or splash page also contains a button to generate the joke punchline.  
@@ -29,14 +29,14 @@ Additionally, the Bootstrap Carousel plugin mentioned earlier uses JavaScript. J
 ### Namecheap
 Namecheap was used to reserve a domain for the website for easier access, which was linked to our Github pages. Users can go to [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) to view the website.
 
-### PlanITPoker
-Stuff.  
+### PlanITPoker  
+PlanITPoker was used to manage user stories. At least 5 user stories were set up on PlanITPoker with descriptions, discussion, and completion time assumptions. 
 
 ### Slack  
-Stuff.  
+Slack is a team messaging app that was used to communicate issues, tasks, deadlines, etc. within the group. Additionally, we merged our slack team account and our repository in order to keep up with commits, issues, and merges. 
 
 ### Speaker Deck  
-Stuff. 
+Speaker Deck was used to share our presentation making our presentation easily accessible.  
 
 ### w3schools.com
 The website was used when looking for templates and for CSS, JavaScript, and Boostrap tutorials. The templates for the carousel plugin and navigation bar were found in w3schools.com and were then styled using CSS.
