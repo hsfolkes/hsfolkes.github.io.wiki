@@ -7,11 +7,14 @@ CSS was used to style the visual aesthetic of the website. Features such as the 
 ### Digital Ocean  
 Digital Ocean is a cloud infrastructure provider that helps deploy applications that run simultaneously on multiple machines. We used Digital Ocean in the hosting of our website.   
 
+### Flask   
+Flask is a micro web framework written in Python that developers use to write web applications. Flask is able to support  websites with dynamic content. We are using Flask in the hosting of our website.   
+
 ### Git  
-Stuff.  
+Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. Git programming was used throughout the development of our websites when making changes, commits, merges, etc. to our repository.   
 
 ### Github  
-Stuff.  
+A github repository was used to maintain all of our necessary web development files including images, css, and javascript files. 
 
 ### Google Slides  
 Stuff. 
