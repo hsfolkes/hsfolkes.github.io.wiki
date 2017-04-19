@@ -18,7 +18,7 @@ We updated our hosting method by implementing Digital Ocean and Flask.
 **Digital Ocean**  
 Stuff.  
 
-**Flask **  
+**Flask**  
 Stuff.  
 
 Users can now visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/).
