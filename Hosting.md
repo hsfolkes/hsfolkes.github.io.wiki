@@ -35,7 +35,7 @@ First, we ensured that we had a directory for templates, which includes HTML pag
 **Creating and Activating a Virtual Environment**  
 A virtual environment was creating using python. A folder named v/env was created in the project directory. The virtual environment was then activated using the terminal. 
 
-**Running Flask** 
+**Running Flask**  
 Now we were able to install the appropriate python packages and flask. The python app.py file was ran. At this point, we ensured that any links in the HTML pages were structured using basic Flask routing. 
 
 Users can now visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/).
