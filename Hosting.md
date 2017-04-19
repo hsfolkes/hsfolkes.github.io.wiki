@@ -28,7 +28,13 @@ Flask and the necessary python packages were installed. Then installation was te
 **Configure and Enable a New Virtual Host**  
 We configured the virtual host after altering the code in the configuring file and enabled the virtual host. The appropriate wsgi files were then created and the app.py file was updated. To ensure that everything is working as it should, the virtual environment was enabled and the python app.py file was ran. 
 
-### Flask    
+### Flask   
+**Restructure Github Repository**  
+First, we ensured that we had a directory for templates, which includes HTML pages, and a directory for static content, which includes CSS, images, and JavaScript files. Additionally, the app.py file is located in the root project folder.  
 
+**Creating and Activating a Virtual Environment**  
+A virtual environment was creating using python. A folder named v/env was created in the project directory. The virtual environment was then activated using the terminal. 
 
+**Running Flask** 
+Now we were able to install the appropriate python packages and flask. 
 Users can now visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/).
