@@ -14,7 +14,7 @@ Flask is a micro web framework written in Python that developers use to write we
 Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency. Git programming was used throughout the development of our websites when making changes, commits, merges, etc. to our repository.   
 
 ### Github  
-A github repository was used to maintain all of our necessary web development files including images, css, and javascript files. Additionally, our github repository was used to host the website. 
+A github repository was used to maintain all of our necessary web development files including images, css, and javascript files. Additionally, our github pages was used to host the website. 
 
 ### Google Slides  
 Google slides was used in the creation of our final team presentation. Google slides allowed all members to collaborate and add to the presentation.  
