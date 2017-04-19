@@ -1,4 +1,5 @@
-Github pages and Namecheap were used to host the website.
+### Static Method
+Initially we used Github pages and Namecheap were used to host the website. 
 
 **Github Pages**   
 In order to host on github pages, we created our repository and named it according to the username.github.io standard, which in our case is hsfolkes.github.io. We cloned the repository onto our local machine. Then, we added and committed the necessary html and css files and images into a dev branch. After ensuring all the files worked properly, we pushed these changes to the master branch in our repository.
@@ -10,5 +11,14 @@ The following steps were completed to link a URL to the Github pages.
 3. In the dashboard of our Namecheap account, we hovered over the house icon and clicked on Advanced DNS options. 
 4. We edited 3 different records:
 The first two were "A Record" records with "@" for Host and IP addresses of 192.30.252.153 and 192.30.252.154, respectively. The final record was a "CNAME Record" with Host set to "www" and the IP Address set to the "hsfolkes.github.io."
+
+### Dynamic Method
+We updated our hosting method by implementing Digital Ocean and Flask. 
+
+**Digital Ocean**  
+Stuff.  
+
+**Flask **  
+Stuff.  
 
 Users can now visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/).
