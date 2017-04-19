@@ -2,6 +2,8 @@ Welcome to the cs329e-idb wiki!
 
 Visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) to view our website and to learn all about the Periodic Table of Elements and relevant topics.
 
+This website was created in conjunction with Elements of Software Engineering at the University of Texas at Austin. All contributing students are currently in pursuit of the Elements of Computing Certificate for non-Computer Science undergraduate students.  
+
 # THE DREAM TEAM
 ### Haley Folkes  
 Haley is a senior Chemistry major and Elements of Computing student. She is currently enrolled in Data Visualization, Introduction to Computational Chemistry, and of course, Software Engineering.  
@@ -38,4 +40,3 @@ Responsibilities:
 -- Generated Mercury, Iron, Gold, and Transition Metal Pages   
 
 
-This website was created in conjunction with Elements of Software Engineering at the University of Texas at Austin. All contributing students are currently in pursuit of the Elements of Computing Certificate for non-Computer Science undergraduate students.  
