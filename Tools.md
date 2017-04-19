@@ -5,10 +5,7 @@ Bootstrap was used to facilitate the formatting of the website. All of the web p
 CSS was used to style the visual aesthetic of the website. Features such as the padding, color, font style of the navigation bar, data tables, images, and text were tailored using CSS. Included in the repository is a style.css file, which was used as a style and formatting template for the navigation bar seen in all the web pages. Within the web html files is css code specific to the web page; for example, in the about html file paragraph padding was specified in order to satisfy the arrangement between team member biographies and pictures.
 
 ### Digital Ocean  
-Stuff.
-
-### Flask  
-Stuff. 
+Digital Ocean is a cloud infrastructure provider that helps deploy applications that run simultaneously on multiple machines. We used Digital Ocean in the hosting of our website.   
 
 ### Git  
 Stuff.  
