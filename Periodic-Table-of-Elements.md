@@ -1,6 +1,6 @@
 Welcome to the cs329e-idb wiki!  
 
-Visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) to view our website and to learn all about the Periodic Table of Elements.
+Visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) to view our website and to learn all about the Periodic Table of Elements and relevant topics.
 
 THE DREAM TEAM
 ### Haley Folkes  
