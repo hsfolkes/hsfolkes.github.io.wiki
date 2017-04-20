@@ -22,9 +22,9 @@ Google slides was used in the creation of our final team presentation. Google sl
 ### Javascript
 Javascript was used to add behavior to the website. At the bottom of the individual pillar pages, there is a chemistry joke with an action button. When the user clicks the button, the punchline to the joke can be read. The home or splash page also contains a button to generate the joke punchline.  
 
-JavaScript was also used to add sortability to the data tables seen in the transition metal pages. The header columns contain arrows allowing the user to sort the tables by descending or ascending order according to any column. In the repository, the file sorttable.js cointains the javascript code allowing the sort feature. This file is referenced on all of the html files of the pillar pages. The following website was used in the creation of the javascript code: [https://www.kryogenix.org/code/browser/sorttable/](https://www.kryogenix.org/code/browser/sorttable/).
-
 Additionally, the Bootstrap Carousel plugin mentioned earlier uses JavaScript. JavaScript is used to define the amount of time before the carousel changes to the next image and it also pauses the carousel once the mouse pointer enters the carousel and continious the cariousel once the mouse pointer exits the carousel. 
+
+JavaScript was also used to add sortability to the data tables seen in the transition metal pages. The header columns contain arrows allowing the user to sort the tables by descending or ascending order according to any column. In the repository, the file sorttable.js cointains the javascript code allowing the sort feature. This file is referenced on all of the html files of the pillar pages. The following website was used in the creation of the javascript code: [https://www.kryogenix.org/code/browser/sorttable/](https://www.kryogenix.org/code/browser/sorttable/).
 
 jQuery, a JavaScript library was used to create the data tables seen in the element, family, and phase page. By using the jQuery libray in the tables, we were able to add features such as sortability, pagination, and the search bar all allowing the user to have more control over what the datatables output. 
 
