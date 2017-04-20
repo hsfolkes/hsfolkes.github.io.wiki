@@ -24,6 +24,7 @@ Sarah is a senior Chemistry major and Elements of Computing student. She has tak
 Responsibilities:  
 -- Generated Gas and Solid Page  
 -- Generated Lanthanides Page  
+-- Set up Digital Ocean
 ### Kevin Pappas  
 Kevin is a senior Mechanical Engineering major and Elements of Computing student. He is currently enrolled in his last engineering course, Mechanical Engineering Design Project, as well as Software Engineering, Data Visualization, and Scientific Computation and Numerical Analysis. 
 
@@ -31,6 +32,7 @@ Responsibilities:
 -- Generated Liquid Page   
 -- Generated Helium Page  
 -- Generated Actinide Page  
+-- Set up Flask
 ### Isis Ramirez  
 Isis is a senior studying Mathematics with a specialization in Statistics & Probability. She is interested in data analytics and data mining. She is completing the Elements of Computing certificate in order to learn about programming and other useful technological tools.  
 
