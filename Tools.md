@@ -26,7 +26,7 @@ Additionally, the Bootstrap Carousel plugin mentioned earlier uses JavaScript. J
 
 JavaScript was also used to add sortability to the data tables seen in the transition metal page. The header columns contain arrows allowing the user to sort the tables by descending or ascending order according to any column. In the repository, the file sorttable.js cointains the javascript code allowing the sort feature. This file is referenced on all of the html files of the pillar pages. The following website was used in the creation of the javascript code: [https://www.kryogenix.org/code/browser/sorttable/](https://www.kryogenix.org/code/browser/sorttable/).
 
-jQuery, a JavaScript library was used to create the data tables seen in the element, family, and phase page. By using the jQuery libray in the tables, we were able to add features such as sortability, pagination, and the search bar all allowing the user to have more control over what the datatables output. 
+jQuery, a JavaScript library was used to create the data tables seen in the element, family, and phase page. By using the jQuery libray in the tables, we were able to add features such as sortability, pagination, and the search bar all at once allowing the user to have more control over what the datatables output. 
 
 ### Namecheap
 Namecheap was used to reserve a domain for the website for easier access, which was linked to our Github pages. Users can go to [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) to view the website.
