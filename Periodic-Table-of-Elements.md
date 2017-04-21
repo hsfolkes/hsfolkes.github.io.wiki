@@ -13,13 +13,15 @@ Responsibilities:
 * Generated Alkali Metal, Alkaline Earth Metal, Halogen, and Noble Gas Pages -- Generated Argon, Fluorine, Calcium, and Sodium Pages
 * Linked Namecheap to Digital Ocean
 * Contributed to Flask Compatibility  
+
 ### Emmanuel Limones  
 Emmanuel is a senior majoring in Human Biology along with the Elements of Computing certificate. To date, he has completed Elements of Databases, Elements of Data Visualization, Elements of Computers/Programming, Elements of Software Design. He is also currently enrolled in Elements of Mobile Computing and Elements of Software Engineering.  
 
 Responsibilities:  
-* Generated Splash Page
+* Generated Splash Page, Cadmium page, and Lithium page
 * Contributed to Pagination Script
 * Contributed to PowerPoint
+* Contributed to the Technical Report
 
 ### Sarah Moor  
 Sarah is a senior Chemistry major and Elements of Computing student. She has taken Elements of Computing, Elements of Software Design, and Elements of Databases. She is currently taking Scientific Computation and Numerical Analysis, Software Engineering, and Data Visualization.  
