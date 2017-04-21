@@ -38,5 +38,11 @@ Slack is a team messaging app that was used to communicate issues, tasks, deadli
 ### Speaker Deck  
 Speaker Deck was used to share our presentation making our presentation easily accessible.  
 
+### Youtube   
+Educational yet fun youtube videos were embedded throughout the website. Videos can be seen on the individual pillar pages and on the home page. 
+
+## sciencelab.com
+Some of the individual element pages are linked to the element's material safety data sheet provided by [sciencelab.com msds list](http://www.sciencelab.com/msdsList.php/). The objective of embedding links to the material safety data sheet is to allow users to learn more about about how to protect themselves when handling certain elements. 
+
 ### w3schools.com
 The website was used when looking for templates and for CSS, JavaScript, and Boostrap tutorials. The templates for the carousel plugin and navigation bar were found in w3schools.com and were then styled using CSS.
