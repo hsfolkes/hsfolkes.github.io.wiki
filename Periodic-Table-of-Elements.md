@@ -1,4 +1,4 @@
-Welcome to the cs329e-idb wiki!  
+* Welcome to the cs329e-idb wiki!  
 
 Visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) or IP Address 107.170.28.172 to view our website and to learn all about the Periodic Table of Elements and relevant topics.
 
@@ -9,17 +9,17 @@ This website was created in conjunction with Elements of Software Engineering at
 Haley is a senior Chemistry major and Elements of Computing student. She is currently enrolled in Data Visualization, Introduction to Computational Chemistry, and of course, Software Engineering.  
 
 Responsibilities:  
--- Generated Phase Page
--- Generated Alkali Metal, Alkaline Earth Metal, Halogen, and Noble Gas Pages -- Generated Argon, Fluorine, Calcium, and Sodium Pages
--- Linked Namecheap to Digital Ocean
--- Contributed to Flask Compatibility  
+* -- Generated Phase Page
+* -- Generated Alkali Metal, Alkaline Earth Metal, Halogen, and Noble Gas Pages -- Generated Argon, Fluorine, Calcium, and Sodium Pages
+* -- Linked Namecheap to Digital Ocean
+* -- Contributed to Flask Compatibility  
 ### Emmanuel Limones  
 Emmanuel is a senior majoring in Human Biology along with the Elements of Computing certificate. To date, he has completed Elements of Databases, Elements of Data Visualization, Elements of Computers/Programming, Elements of Software Design. He is also currently enrolled in Elements of Mobile Computing and Elements of Software Engineering.  
 
 Responsibilities:  
--- Generated Splash Page
--- Contributed to Pagination Script
--- Contributed to PowerPoint
+* -- Generated Splash Page
+* -- Contributed to Pagination Script
+* -- Contributed to PowerPoint
 
 ### Sarah Moor  
 Sarah is a senior Chemistry major and Elements of Computing student. She has taken Elements of Computing, Elements of Software Design, and Elements of Databases. She is currently taking Scientific Computation and Numerical Analysis, Software Engineering, and Data Visualization.  
