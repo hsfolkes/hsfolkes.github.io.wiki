@@ -32,8 +32,7 @@ Namecheap was used to reserve a domain for the website for easier access, which 
 ### PlanITPoker  
 PlanITPoker was used to manage user stories. At least 5 user stories were set up on PlanITPoker with descriptions, discussion, and completion time assumptions. 
 
-
-## sciencelab.com
+### sciencelab.com
 Some of the individual element pages are linked to the element's material safety data sheet provided by the [sciencelab msds list](http://www.sciencelab.com/msdsList.php/). The objective of embedding links to the material safety data sheet is to allow users to learn more about about how to protect themselves when handling certain elements.  
 
 ### Slack  
