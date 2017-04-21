@@ -18,6 +18,8 @@ Emmanuel is a senior majoring in Human Biology along with the Elements of Comput
 Responsibilities:  
 -- Generated Splash Page   
 -- Generated Cadmium and Lithium Pages  
+-- Set up the team presentation
+
 ### Sarah Moor  
 Sarah is a senior Chemistry major and Elements of Computing student. She has taken Elements of Computing, Elements of Software Design, and Elements of Databases. She is currently taking Scientific Computation and Numerical Analysis, Software Engineering, and Data Visualization.  
 
