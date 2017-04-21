@@ -1,4 +1,4 @@
-* Welcome to the cs329e-idb wiki!  
+Welcome to the cs329e-idb wiki!  
 
 Visit [theperiodicelementsofcomputing.me](http://theperiodicelementsofcomputing.me/) or IP Address 107.170.28.172 to view our website and to learn all about the Periodic Table of Elements and relevant topics.
 
